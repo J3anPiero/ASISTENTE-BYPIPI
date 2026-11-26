@@ -10,6 +10,10 @@ Después de instalarlo funciona **sin Internet**.
 - Interfaz web para subir PDFs y chatear, o chat por consola
 - Guarda cada conversación en `app/historial/`
 
+📄 **Guía completa en PDF:** [docs/Guia_Asistente_BYPIPI.pdf](docs/Guia_Asistente_BYPIPI.pdf) — qué es, cómo funciona, instalación y uso.
+
+![Interfaz web](docs/captura_web.jpg)
+
 ---
 
 ## ✅ Requisitos
